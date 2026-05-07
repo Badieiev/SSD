@@ -1,0 +1,14 @@
+<div class="cont">
+    <form action="updated.php" method="post" class="formInput">
+        <input type="hidden" name="ud_id" value="<?php echo $id; ?>">
+        <label for="ud_forename">First Name:</label>
+        <input type="text" name="ud_forename" id="ud_forename" value="<?php if (isset($forename)) echo $forename; ?>" required><br>
+        <label for="ud_surname">Second Name:</label>
+        <input type="text" name="ud_surname" id="ud_surname" value="<?php if (isset($surname)) echo $surname; ?>" required><br>
+        <label for="ud_phone">Phone: </label>
+        <input type="tel" name="ud_phone" id="ud_phone" pattern="^(?:\+353|0)\d{9}$" value="<?php if (isset($phone)) echo $phone; ?>" required><br>
+        <label for="ud_email">Email: </label>
+        <input type="email" name="ud_email" id="ud_email" value="<?php if (isset($email))echo $email; ?>" required><br>
+        <input type="Submit" value="Update" name="submitdetails" class="btn">
+    </form>
+</div>

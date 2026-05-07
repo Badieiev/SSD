@@ -1,0 +1,18 @@
+<div class="cont">
+    <h2>Add new Product</h2>
+    <form action="addProduct.php" method="post" class="formInput">
+        <label for="cname">Name:</label>
+        <input type="text" name="cname" id="cname" required><br>
+
+        <label for="cquantity">Quantity:</label>
+        <input type="number" name="cquantity" id="cquantity" min="0" required><br>
+
+        <label for="cprice">Price:</label>
+        <input type="number" name="cprice" id="cprice" min="0.00" max="99999.99" step="0.01" required><br>
+
+        <label for="cdescription">Description:</label>
+        <input type="text" name="cdescription" id="cdescription"><br>
+
+        <input type="submit" name="submitdetails" class="btn">
+    </form>
+</div>

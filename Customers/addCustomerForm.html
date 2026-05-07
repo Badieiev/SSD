@@ -1,0 +1,18 @@
+<div class="cont">
+    <h2>Add new Customer</h2>
+    <form action="addCustomer.php" method="post" class="formInput">
+        <label for="cname">Name:</label>
+        <input type="text" name="cname" id="cname"><br>
+
+        <label for="csurname">Surname:</label>
+        <input type="text" name="csurname" id="csurname"><br>
+
+        <label for="cemail">Email:</label>
+        <input type="email" name="cemail" id="cemail"><br>
+
+        <label for="cphone">Phone:</label>
+        <input type="tel" name="cphone" id="cphone" pattern="^(?:\+353|0)\d{9}$" placeholder="+353XXXXXXXXX or 0XXXXXXXXX"><br>
+
+        <input type="submit" name="submitdetails" class="btn">
+    </form>
+</div>
